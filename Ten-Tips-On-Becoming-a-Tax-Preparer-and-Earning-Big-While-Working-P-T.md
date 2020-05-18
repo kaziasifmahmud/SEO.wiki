@@ -19,3 +19,5 @@ Learning in a Franchise Store's tax classes will help you to pass the RTRP Exam.
 
 10. Once you learn the basic tax codes and how to prepare a tax return, then you will be ready to take the IRS's RTRP Exam. This exam will increase your hourly earning ability and also enable you to work for yourself. It is a good idea to work for another Tax Service before starting out on your own, this will give you a solid foundation and will increase your confidence level.
 
+Learn more <a href="https://taxfyle.com/blog/how-to-become-a-certified-tax-preparer"> click here </a>
+
