@@ -1,0 +1,13 @@
+<p><img src="https://i.imgur.com/f4Igklf.jpg" alt="" width="820" height="410" /></p>
+
+When you think about hiring someone for your home, you may not think about calling maids to come in and clean. "Housecleaner" is probably a term that is used more frequently today. Whatever you want to call them, they can help you tremendously as you strive to keep your home clean and tidy. It becomes more difficult the busier you are or when you have health problems.
+
+Before hiring a domestic worker to work at your home, you should know something about her background and experience. All maids do not have the same responsibilities. A lot will depend on what you want them to do. Some may be used to cooking meals as part of their job, while others are strictly engaged in cleaning. You must decide ahead of time what you are looking for, and then by looking at their background and experience, you can decide which ones might work for you.
+
+In addition to background and experience, you should also find out what your normal rate is for your job. You should check with other people who work as <a href="https://www.lazy.com.sg/part-time-maid">part time maid</a>  to find out what the current rate is. If you ask someone who works for an agency, they will tell you an amount that is less per hour than a person who does the work on their own, but you will be charged approximately the same amount if you hire an agency or a person because part of the money goes to the agency.
+
+The insurance status of a person you hire is also important for you to know. If you hire someone who doesn't have insurance, then you could be liable if you get hurt on the job. You should have them sign some kind of agreement that they will not sue you for injuries that occur while you are at home. If you hire maids who are from an agency, the agency most likely has them insured.
+
+Whether you don't have time to clean or physically can't, you should try to find a service that meets your needs. If you're not determined and have a few options in mind, you can try searching for them to see if you can find reviews of their work. Seeking this could resolve your indecision.
+
+Once you have chosen the domestic worker to work on your home, you need to make sure you treat her correctly. If you've ever done manual labor, you know that sometimes you may feel like a short man when you're probably working harder to some degree. Your maiden might also feel that way. By helping your maid feel at home while cleaning, you can help her do a better job. The feeling of ownership will develop to some degree, and she could start cleaning it up as if it were hers.
